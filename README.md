@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/Sumit1sah/DSA-Leetcode/tree/master/0001-two-sum) |
 | [0004-median-of-two-sorted-arrays](https://github.com/Sumit1sah/DSA-Leetcode/tree/master/0004-median-of-two-sorted-arrays) |
 | [0015-3sum](https://github.com/Sumit1sah/DSA-Leetcode/tree/master/0015-3sum) |
 | [0037-sudoku-solver](https://github.com/Sumit1sah/DSA-Leetcode/tree/master/0037-sudoku-solver) |
@@ -109,6 +110,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/Sumit1sah/DSA-Leetcode/tree/master/0001-two-sum) |
 | [0012-integer-to-roman](https://github.com/Sumit1sah/DSA-Leetcode/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/Sumit1sah/DSA-Leetcode/tree/master/0013-roman-to-integer) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/Sumit1sah/DSA-Leetcode/tree/master/0017-letter-combinations-of-a-phone-number) |
